@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOVIE CLIPS UGA</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="glass">
+  <h1>MOVIE CLIPS UGA</h1>
+  <button id="account">Sign up</button>
+</header>
+
+<main>
+  
+  <!--serach-->
+  <input type="search" placeholder="Search for a Movie...." onkeypress="go()" id="mysearch">
+  
+  <h2>Latest clips</h2>
+  <div class="grid"
+
+    <!-- POSTER CARD: copy this whole block to add more.
+         data-video = your video link
+         style="background-image:url('movieclip.jpeg')" = your poster -->
+    <article class="card glass" data-name="the garfield movie">
+      <div class="poster"  style="background-image:url('Garfield.jpeg)"><img src ="/Images/Garfield.jpeg"></div>
+      <h3>The Garfield Movie</h3>
+      <button class="btn watch" data-video="player.html?video=movies/fireworks.mp4">▶ Watch</button>
+    </article>
+    <article class="card glass" data-name="dora and the lost city of gold">
+      <div class="poster" style="background-image:url('Dora.jpeg)"><img src ="/Images/Dora.jpeg"></div>
+      <h3>Dora and the Lost City of Gold</h3>
+      <button class="watch" data-video="">▶ Watch</button>
+    </article>
+    <article class="card glass" data-name="bholaa">
+      <div class="poster" style="background-image:url('Bholaa.jpg')"><img src ="/Images/Bholaa.jpeg"></div>
+      <h3>Bholaa</h3>
+      <button class="watch" data-video="">▶ Watch</button>
+    </article>
+<article class="card glass" data-name="dora and the lost city of gold">
+  <div class="poster" style="background-image:url('Dora.jpeg)"><img src="/Images/Dora.jpeg"></div>
+  <h3>Dora and the Lost City of Gold</h3>
+  <button class="watch" data-video="">▶ Watch</button>
+</article>
+
+<article class="card glass" data-name="dora and the lost city of gold">
+  <div class="poster" style="background-image:url('Dora.jpeg)"><img src="/Images/Dora.jpeg"></div>
+  <h3>Dora and the Lost City of Gold</h3>
+  <button class="watch" data-video="">▶ Watch</button>
+</article>
+
+<article class="card glass" data-name="dora and the lost city of gold">
+  <div class="poster" style="background-image:url('Dora.jpeg)"><img src="/Images/Dora.jpeg"></div>
+  <h3>Dora and the Lost City of Gold</h3>
+  <button class="watch" data-video="/Images/fireworks.mp4">Watch</button>
+</article>
+  </div>
+</main>
+
+<dialog id="box">
+  <form id="form">
+    <h2 id="heading" style="margin-top:0">Sign up to watch</h2>
+    <input id="name" placeholder="Your name" autocomplete="name">
+    <input id="email" type="email" placeholder="Email" autocomplete="email" required>
+    <input id="pass" type="password" placeholder="Password (6+ characters)" minlength="6" required>
+    <button id="go">Sign up</button>
+    <button type="button" class="link" id="swap">I already have an account</button>
+    <button type="button" class="link" id="close">Close</button>
+    <p id="msg" role="alert"></p>
+  </form>
+</dialog>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
